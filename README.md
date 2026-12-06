@@ -5,8 +5,7 @@ A snow-powered tower defense for the **Terricon Valley Christmas game jam**.
 - **Theme #11** – The Nutcracker and the Mouse King (night toy battle, tactics / tower defense)
 - **Twist #7** – Snow decides everything (build, roll, melt, slide)
 
-**Play:** https://sas1k00.github.io/terricon/ — opens **Karaganda Nutcracker** (the main game). The first prototype, the top-down
-tower defense, is at https://sas1k00.github.io/terricon/td/. No install; works in any desktop or phone browser (turn the phone sideways).
+**Play:** https://sas1k00.github.io/terricon/ — opens **Karaganda Nutcracker** (the main game).
 
 > Кратко (RU): браузерная tower defense. Снег — единственный ресурс и оружие: катаешь снежный ком по клеткам, отпускаешь — получается снеговик; чем длиннее путь кома, тем сильнее снеговик. Печки на карагандинском угле и мыши-шахтёры топят снеговиков. Три уровня, босс — Мышиный король. Языки: қазақша / русский / English.
 
@@ -27,18 +26,6 @@ slope knocks out plain mice, pops thimbles and throws everyone else back, dazed 
 (easy/normal/hard).
 Pseudo-3D on a 2D canvas, so every object can be a flat 2D sprite. The first game on a device opens with a short three-panel story (miners, the terricon, the Mouse King's army in the old shaft, the Nutcracker waking up; skippable, replay with the Story button), then a guided 20-second tutorial (replay it from the start screen).
 
-## How to play the tower defense prototype (`/td/`)
-
-| Action | Mouse / touch |
-|---|---|
-| **Roll** a snowball | Press on a snow tile and drag across neighbouring snow tiles. Every tile adds 1 snow (max 7). Drag back to undo. |
-| **Build a snowman** | Release on the last tile. Size grows with the ball: 1–2 small · 3–4 medium · 5–7 big (splash damage). |
-| **Make a trap** | Release the ball on the mice trail. Small = snowdrift (slows). 3+ = ice (mice slip and fall, taking extra damage). |
-| **Repack** | Tap a snowman: it absorbs 1 snow from a neighbouring tile (grows / stops melting). |
-| **Crack!** | Tap the Nutcracker (or Space): hits and stuns every mouse near the tree. 22 s cooldown. |
-| Other keys | `P`/`Esc` pause · `M` mute |
-
-Stop the mice from reaching the Christmas tree. Survive every wave of the level to win; the score carries across levels.
 
 ## How the theme and twist live in the mechanics
 
